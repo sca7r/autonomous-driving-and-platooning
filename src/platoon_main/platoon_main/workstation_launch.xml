@@ -1,0 +1,32 @@
+<launch>
+ <node
+        pkg="platoon_ego_localization"
+        exec="platoon_ego_localization"
+        name="platoon_ego_localization"
+        output="screen"/>    
+    <node
+        pkg="platoon_path_planner"
+        exec="pathplanner_pubsub_node"
+        name="platoon_pathplanner"
+        output="screen"/>      
+    <node
+        pkg="platoon_trajectoryplanner"
+        exec="controller"
+        name="platoon_trajectoryplanner"
+        output="screen"/>               
+    <node
+        pkg="platoon_decision_component"
+        exec="platoon_decision_component"
+        name="platoon_decision_component"
+        output="screen"/>
+    <node
+        pkg="platoon_v2x_handler"
+        exec="platoon_v2x_handler"
+        name="platoon_v2x_handler"
+        output="screen"/>
+    <node
+        pkg="platoon_v2x_handler"
+        exec="platoon_cam_publisher"
+        name="platoon_cam_publisher"
+        output="screen"/>
+</launch>

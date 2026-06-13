@@ -1,0 +1,19 @@
+safety_supervisor:
+  ros__parameters:
+    min_gap_m: 0.4
+    check_period_s: 0.05
+    heartbeat_period_s: 1.0
+    heartbeat_timeout_s: 3.0
+    watched_nodes: ["world_model", "command_arbiter"]
+
+command_arbiter:
+  ros__parameters:
+    input_timeout_s: 0.5
+    publish_period_s: 0.05
+    heartbeat_period_s: 1.0
+
+diagnostics_aggregator:
+  ros__parameters:
+    publish_period_s: 1.0
+    heartbeat_timeout_s: 3.0
+    watched_nodes: ["world_model", "safety_supervisor", "command_arbiter", "platoon_decision_component", "platoon_ego_localization"]

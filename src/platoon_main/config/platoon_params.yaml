@@ -1,0 +1,24 @@
+# Central parameter file for the Platoon stack.
+# Replace machine-specific placeholder paths with values for your setup, then pass
+# this file to the bring-up launch.  Per-node parameters can also be split into the
+# config/ folders of the individual packages.
+
+platoon_ego_localization:
+  ros__parameters:
+    # Origin of the model city, used for ENU -> geodetic conversion.
+    lat_0: 50.24132213367954
+    lon_0: 11.321265180951718
+    alt_0: 310.0
+    car_id: "6"
+    # Directory for Kalman-filter CSV logs.
+    log_dir: "logs"
+
+platoon_lead_vehicle:
+  ros__parameters:
+    lv_id: 4
+    distance: 0.5
+
+platoon_lateral_controller:
+  ros__parameters:
+    wheelbase: 2.5
+    max_steering_angle: 0.5

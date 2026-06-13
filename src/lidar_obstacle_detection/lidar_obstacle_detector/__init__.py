@@ -1,0 +1,1 @@
+from lidar_obstacle_detector.main import LidarObstacleDetector

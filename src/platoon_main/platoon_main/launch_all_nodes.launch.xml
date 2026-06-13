@@ -1,0 +1,10 @@
+<launch>
+    <node pkg="platoon_communication_component" exec="communication_node" name="platoon_communication_component" output="screen"/>
+    <node pkg="platoon_longitudinal_controller" exec="longitudinal_pubsub_node" name="platoon_longitudinal_controller" output="screen"/>
+    <node pkg="platoon_object_processing" exec="platoon_object_processing" name="platoon_object_processing" output="screen"/>
+    <node pkg="platoon_path_planner" exec="pathplanner_pubsub_node" name="platoon_pathplanner" output="screen"/>
+    <node pkg="platoon_trajectoryplanner" exec="trajectoryplanner" name="platoon_trajectoryplanner" output="screen"/>
+    <node pkg="platoon_ego_localization" exec="platoon_ego_localization" name="platoon_ego_localization" output="screen"/>
+    <node pkg="platoon_lateral_controller" exec="platoon_lateral_controller" name="platoon_lateral_controller" output="screen"/>
+    <node pkg="platoon_decision_component" exec="platoon_decision_component" name="platoon_decision_component" output="screen"/>
+</launch>

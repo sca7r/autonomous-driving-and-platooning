@@ -1,0 +1,1 @@
+from number_plate_reader.number_plate_reader import NumberPlateReader

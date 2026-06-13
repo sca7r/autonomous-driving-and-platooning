@@ -1,0 +1,11 @@
+<library path="hv_panel">
+  <class name="my_rviz_panels::HVPanel" type="my_rviz_panels::HVPanel" base_class_type="rviz_common::Panel">
+    <description>Custom HV Panel</description>
+  </class>
+</library>
+
+<library path="lv_panel">
+  <class name="my_rviz_panels::LVPanel" type="my_rviz_panels::LVPanel" base_class_type="rviz_common::Panel">
+    <description>Custom LV Panel</description>
+  </class>
+</library>

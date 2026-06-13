@@ -1,0 +1,29 @@
+************* Module number_plate_reader
+number_plate_reader/__init__.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+************* Module number_plate_reader.number_plate_reader
+number_plate_reader/number_plate_reader.py:36:0: C0301: Line too long (104/100) (line-too-long)
+number_plate_reader/number_plate_reader.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+number_plate_reader/number_plate_reader.py:11:0: C0115: Missing class docstring (missing-class-docstring)
+number_plate_reader/number_plate_reader.py:58:4: R0914: Too many local variables (20/15) (too-many-locals)
+number_plate_reader/number_plate_reader.py:119:15: W0718: Catching too general exception Exception (broad-exception-caught)
+number_plate_reader/number_plate_reader.py:69:19: I1101: Module 'cv2' has no 'cvtColor' member, but source is unavailable. Consider adding this module to extension-pkg-allow-list if you want to perform analysis based on run-time introspection of living objects. (c-extension-no-member)
+number_plate_reader/number_plate_reader.py:69:39: I1101: Module 'cv2' has no 'COLOR_BGR2GRAY' member, but source is unavailable. Consider adding this module to extension-pkg-allow-list if you want to perform analysis based on run-time introspection of living objects. (c-extension-no-member)
+number_plate_reader/number_plate_reader.py:72:28: I1101: Module 'cv2' has no 'bilateralFilter' member, but source is unavailable. Consider adding this module to extension-pkg-allow-list if you want to perform analysis based on run-time introspection of living objects. (c-extension-no-member)
+number_plate_reader/number_plate_reader.py:75:20: I1101: Module 'cv2' has no 'Canny' member, but source is unavailable. Consider adding this module to extension-pkg-allow-list if you want to perform analysis based on run-time introspection of living objects. (c-extension-no-member)
+number_plate_reader/number_plate_reader.py:78:26: I1101: Module 'cv2' has no 'findContours' member, but source is unavailable. Consider adding this module to extension-pkg-allow-list if you want to perform analysis based on run-time introspection of living objects. (c-extension-no-member)
+number_plate_reader/number_plate_reader.py:78:57: I1101: Module 'cv2' has no 'RETR_TREE' member, but source is unavailable. Consider adding this module to extension-pkg-allow-list if you want to perform analysis based on run-time introspection of living objects. (c-extension-no-member)
+number_plate_reader/number_plate_reader.py:78:72: I1101: Module 'cv2' has no 'CHAIN_APPROX_SIMPLE' member, but source is unavailable. Consider adding this module to extension-pkg-allow-list if you want to perform analysis based on run-time introspection of living objects. (c-extension-no-member)
+number_plate_reader/number_plate_reader.py:81:44: I1101: Module 'cv2' has no 'contourArea' member, but source is unavailable. Consider adding this module to extension-pkg-allow-list if you want to perform analysis based on run-time introspection of living objects. (c-extension-no-member)
+number_plate_reader/number_plate_reader.py:86:28: I1101: Module 'cv2' has no 'arcLength' member, but source is unavailable. Consider adding this module to extension-pkg-allow-list if you want to perform analysis based on run-time introspection of living objects. (c-extension-no-member)
+number_plate_reader/number_plate_reader.py:87:25: I1101: Module 'cv2' has no 'approxPolyDP' member, but source is unavailable. Consider adding this module to extension-pkg-allow-list if you want to perform analysis based on run-time introspection of living objects. (c-extension-no-member)
+number_plate_reader/number_plate_reader.py:99:12: I1101: Module 'cv2' has no 'drawContours' member, but source is unavailable. Consider adding this module to extension-pkg-allow-list if you want to perform analysis based on run-time introspection of living objects. (c-extension-no-member)
+number_plate_reader/number_plate_reader.py:102:34: I1101: Module 'cv2' has no 'bitwise_and' member, but source is unavailable. Consider adding this module to extension-pkg-allow-list if you want to perform analysis based on run-time introspection of living objects. (c-extension-no-member)
+number_plate_reader/number_plate_reader.py:105:25: I1101: Module 'cv2' has no 'boundingRect' member, but source is unavailable. Consider adding this module to extension-pkg-allow-list if you want to perform analysis based on run-time introspection of living objects. (c-extension-no-member)
+number_plate_reader/number_plate_reader.py:110:56: E0602: Undefined variable 'cv_image' (undefined-variable)
+number_plate_reader/number_plate_reader.py:118:12: W0101: Unreachable code (unreachable)
+number_plate_reader/number_plate_reader.py:102:12: W0612: Unused variable 'number_plate_region' (unused-variable)
+number_plate_reader/number_plate_reader.py:124:0: C0116: Missing function or method docstring (missing-function-docstring)
+
+-----------------------------------
+Your code has been rated at 8.03/10
+

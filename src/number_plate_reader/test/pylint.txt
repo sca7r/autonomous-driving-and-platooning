@@ -1,0 +1,20 @@
+************* Module test_number_plate_reader
+src/number_plate_reader/test/test_number_plate_reader.py:64:0: C0301: Line too long (102/100) (line-too-long)
+src/number_plate_reader/test/test_number_plate_reader.py:99:0: C0305: Trailing newlines (trailing-newlines)
+src/number_plate_reader/test/test_number_plate_reader.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+src/number_plate_reader/test/test_number_plate_reader.py:15:4: C0415: Import outside toplevel (rclpy) (import-outside-toplevel)
+src/number_plate_reader/test/test_number_plate_reader.py:24:65: W0621: Redefining name 'setup_ros_node' from outer scope (line 13) (redefined-outer-name)
+src/number_plate_reader/test/test_number_plate_reader.py:24:39: W0613: Unused argument 'mock_detect_number_plate' (unused-argument)
+src/number_plate_reader/test/test_number_plate_reader.py:46:21: W0621: Redefining name 'setup_ros_node' from outer scope (line 13) (redefined-outer-name)
+src/number_plate_reader/test/test_number_plate_reader.py:61:24: W0621: Redefining name 'setup_ros_node' from outer scope (line 13) (redefined-outer-name)
+src/number_plate_reader/test/test_number_plate_reader.py:77:65: W0621: Redefining name 'setup_ros_node' from outer scope (line 13) (redefined-outer-name)
+src/number_plate_reader/test/test_number_plate_reader.py:77:26: W0613: Unused argument 'mock_detect_number_plate' (unused-argument)
+src/number_plate_reader/test/test_number_plate_reader.py:4:0: C0411: standard import "unittest.mock.MagicMock" should be placed before third party imports "pytest", "rclpy.node.Node", "rclpy.qos.QoSProfile" (wrong-import-order)
+src/number_plate_reader/test/test_number_plate_reader.py:2:0: W0611: Unused Node imported from rclpy.node (unused-import)
+src/number_plate_reader/test/test_number_plate_reader.py:3:0: W0611: Unused QoSProfile imported from rclpy.qos (unused-import)
+src/number_plate_reader/test/test_number_plate_reader.py:8:0: W0611: Unused import cv2 (unused-import)
+src/number_plate_reader/test/test_number_plate_reader.py:9:0: W0611: Unused import pytesseract (unused-import)
+
+------------------------------------------------------------------
+Your code has been rated at 6.74/10 (previous run: 6.74/10, +0.00)
+

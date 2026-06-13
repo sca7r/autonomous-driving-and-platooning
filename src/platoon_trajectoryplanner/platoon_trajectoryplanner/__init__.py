@@ -1,0 +1,2 @@
+from platoon_trajectoryplanner.ros2can_controller import TrajectoryNode
+

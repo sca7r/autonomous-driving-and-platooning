@@ -1,0 +1,30 @@
+repositories:
+  communication_component:
+    type: git
+    url: https://github.com/harshpatil/platoon_communication_component.git
+    version: main
+
+  object_detection:
+    type: git
+    url: https://github.com/harshpatil/platoon_object_detection.git
+    version: main
+
+  trajectoryplanner:
+    type: git
+    url: https://github.com/harshpatil/platoon_trajectoryplanner.git
+    version: main
+
+  pathplanner:
+    type: git
+    url: https://github.com/harshpatil/platoon_pathplanner.git
+    version: main
+
+  decision_component:
+    type: git
+    url: https://github.com/harshpatil/platoon_ego_localization.git
+    version: main
+
+  ego_localization:
+    type: git
+    url: https://github.com/harshpatil/platoon_main.git
+    version: main
